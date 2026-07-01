@@ -63,4 +63,4 @@ while True:
     cv.imshow("Image", img)
     # cv.imshow("ImageBlur", imgBlur)
     # cv.imshow("ImageMedian", imgMedian)
-    cv.waitKey(10)
+    cv.waitKey(1)
